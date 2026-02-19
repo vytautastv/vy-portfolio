@@ -1,0 +1,39 @@
+
+
+.date {
+    font-size: 0.8rem;
+    color: var(--accent-2);
+    font-weight: bold;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.company {
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: #fff;
+    opacity: 0.9;
+}
+
+.contact-info {
+    margin-top: 10px;
+    font-size: 0.9rem;
+    color: #bbb;
+}
+
+.tag-container {
+    margin-top: 1.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.skills-section {
+    padding: 0 10% 5% 10%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.skill-box {
+    text-align: center;
+}
